@@ -30,7 +30,7 @@ RUN --mount=type=cache,target=/root/.cache/uv \
  && rm -rf src
 
 
-FROM python:3.12-slim-bookworm
+FROM python:3.15-slim-bookworm
 # ffmpeg/ffprobe: the folder source cuts clips from segments with them.
 # INTEL_GPU=1 (compose.gpu.yml) adds the compute runtime OpenVINO's GPU
 # plugin needs; without it the detector runs on the CPU.
