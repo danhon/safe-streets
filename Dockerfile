@@ -1,4 +1,4 @@
-# syntax=docker/dockerfile:1.7
+# syntax=docker/dockerfile:1.29
 
 # The dependencies and the detector, in layers that change only with
 # uv.lock or the pinned model; the code (src/) is copied last.
